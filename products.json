@@ -32,17 +32,17 @@
  "products": [
   {
    "id": 1,
-   "name": "Комплект «Taraz»",
-   "category": "single",
-   "price": 11990,
+   "name": "комплект наволочек «Лето»",
+   "category": "double",
+   "price": 8500,
    "inStock": true,
-   "description": "Лаконичный комплект в природном оливковом оттенке.",
+   "description": "Летний хлопковый комплект наволочек",
    "specs": [
     "100% хлопок",
-    "1,5 спальный",
+    "2 спальный",
     "Наволочки 50×70"
    ],
-   "image": "",
+   "image": "turkmen2.jpg",
    "type": "set",
    "color": "#a8bca9",
    "bg": "#dce5dc"
