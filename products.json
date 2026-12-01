@@ -32,9 +32,9 @@
  "products": [
   {
    "id": 1,
-   "name": "Комплект «Olive»",
+   "name": "Комплект «Taraz»",
    "category": "single",
-   "price": 12900,
+   "price": 11990,
    "inStock": true,
    "description": "Лаконичный комплект в природном оливковом оттенке.",
    "specs": [
