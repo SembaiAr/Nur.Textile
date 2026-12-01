@@ -1,0 +1,170 @@
+{
+ "settings": {
+  "whatsapp": "77056302893",
+  "phoneDisplay": "+7 705 630-28-93",
+  "instagramUrl": "https://www.instagram.com/nur.textile.taraz",
+  "instagramHandle": "@nur.textile.taraz",
+  "currency": "₸",
+  "note": "* Товары, цены и характеристики на этой странице — демонстрационный пример. Замените их на реальные данные магазина."
+ },
+ "categories": [
+  {
+   "id": "double",
+   "name": "Двухместные"
+  },
+  {
+   "id": "single",
+   "name": "Одноместные"
+  },
+  {
+   "id": "euro",
+   "name": "Евро"
+  },
+  {
+   "id": "pillows",
+   "name": "Подушки"
+  },
+  {
+   "id": "covers",
+   "name": "Покрывала"
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "name": "Комплект «Olive»",
+   "category": "single",
+   "price": 12900,
+   "inStock": true,
+   "description": "Лаконичный комплект в природном оливковом оттенке.",
+   "specs": [
+    "100% хлопок",
+    "1,5 спальный",
+    "Наволочки 50×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#a8bca9",
+   "bg": "#dce5dc"
+  },
+  {
+   "id": 2,
+   "name": "Комплект «Vanilla»",
+   "category": "double",
+   "price": 17500,
+   "inStock": true,
+   "description": "Нежный сатиновый комплект для уютной спальни.",
+   "specs": [
+    "Сатин",
+    "2 спальный",
+    "Наволочки 50×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#c9a98d",
+   "bg": "#e8dfd0"
+  },
+  {
+   "id": 3,
+   "name": "Комплект «Cloud»",
+   "category": "euro",
+   "price": 15900,
+   "inStock": true,
+   "description": "Мягкая фактура и светлый оттенок для спокойного отдыха.",
+   "specs": [
+    "Микрофибра",
+    "Евро",
+    "Наволочки 50×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#aeb9c8",
+   "bg": "#dfe3e8"
+  },
+  {
+   "id": 4,
+   "name": "Комплект «Rose»",
+   "category": "double",
+   "price": 14500,
+   "inStock": true,
+   "description": "Романтичный пудровый цвет и приятная к телу ткань.",
+   "specs": [
+    "Хлопок",
+    "2 спальный",
+    "Наволочки 70×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#c5aebc",
+   "bg": "#e6e0e4"
+  },
+  {
+   "id": 5,
+   "name": "Комплект «Sage»",
+   "category": "euro",
+   "price": 18900,
+   "inStock": true,
+   "description": "Современная классика в нежном оттенке шалфея.",
+   "specs": [
+    "Сатин",
+    "Евро",
+    "Наволочки 50×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#b9b99b",
+   "bg": "#e7e4d9"
+  },
+  {
+   "id": 6,
+   "name": "Комплект «Latte»",
+   "category": "single",
+   "price": 11900,
+   "inStock": true,
+   "description": "Тёплый кофейный оттенок, который легко впишется в интерьер.",
+   "specs": [
+    "Микрофибра",
+    "1,5 спальный",
+    "Наволочки 50×70"
+   ],
+   "image": "",
+   "type": "set",
+   "color": "#c6a58d",
+   "bg": "#e8ddd2"
+  },
+  {
+   "id": 7,
+   "name": "Подушка «Soft»",
+   "category": "pillows",
+   "price": 4900,
+   "inStock": true,
+   "description": "Мягкая и удобная подушка для комфортного отдыха.",
+   "specs": [
+    "50×70 см",
+    "Мягкое наполнение",
+    "1 шт."
+   ],
+   "image": "",
+   "type": "pillow",
+   "color": "#d5dfd2",
+   "bg": "#e3e9e1"
+  },
+  {
+   "id": 8,
+   "name": "Покрывало «Latte»",
+   "category": "covers",
+   "price": 9900,
+   "inStock": true,
+   "description": "Декоративное покрывало в тёплом нейтральном оттенке.",
+   "specs": [
+    "Размер 200×220 см",
+    "Мягкая ткань",
+    "1 шт."
+   ],
+   "image": "",
+   "type": "cover",
+   "color": "#c5a98e",
+   "bg": "#e9e0d6"
+  }
+ ]
+}

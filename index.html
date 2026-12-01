@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#667c70">
+<title>Nur.Textile — постельное бельё</title>
+<style>
+:root{--green:#667c70;--deep:#173d2e;--gold:#d7b45e;--cream:#f7f5ef;--ink:#26352d;--muted:#778078;--line:#e8e5dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:Georgia,serif;font-size:23px;color:var(--deep)}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%}
+nav{display:flex;gap:28px;color:#536158;font-size:14px}nav a:hover{color:#a17c2c}
+.order-top,.btn{background:var(--deep);color:white;border:0;border-radius:30px;padding:13px 21px;font-weight:600;cursor:pointer;display:inline-block}
+.hero{background:linear-gradient(115deg,rgba(23,61,46,.94),rgba(75,103,87,.87)),url('') center/cover;color:#fff;padding:76px 0 82px}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}
+.eyebrow{color:#f0d68e;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:bold}
+h1{font:clamp(38px,5vw,64px)/1.08 Georgia,serif;margin:18px 0}
+.hero p{color:#e3e9e2;line-height:1.7;max-width:520px;font-size:16px}
+.hero .btn{background:var(--gold);color:#26352d;margin-top:15px}
+.delivery-note{display:inline-flex;align-items:center;gap:9px;margin-top:17px;padding:10px 15px;border:1px solid #d7b45e88;border-radius:24px;color:#f0d68e;font-size:14px;font-weight:600}
+.delivery-note span{font-size:16px}
+
+.hero-logo{max-width:340px;width:100%;justify-self:center;border-radius:8px;mix-blend-mode:screen;opacity:.94}
+.section{padding:70px 0}.section-head{text-align:center;margin-bottom:34px}
+.kicker{color:#a17c2c;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:bold}
+h2{font:38px Georgia,serif;color:var(--deep);margin:10px 0}
+.sub{color:var(--muted);font-size:14px;line-height:1.6}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px 0 30px}
+.filter{border:1px solid #d9ddd5;background:transparent;color:#526057;border-radius:24px;padding:9px 17px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--deep);color:#fff;border-color:var(--deep)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.product{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.product:hover{transform:translateY(-4px);box-shadow:0 12px 28px #24372a12}
+.product-art{height:210px;display:grid;place-items:center;position:relative;overflow:hidden}
+.product-art:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:#ffffff55}
+.product-art svg{width:78%;height:78%;position:relative;filter:drop-shadow(0 12px 12px #26352d20)}
+.product-body{padding:20px}
+.product h3{font:23px Georgia,serif;color:var(--deep);margin:0 0 8px}
+.desc{font-size:13px;color:var(--muted);line-height:1.5;min-height:40px}
+.specs{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+.spec{font-size:11px;background:#f2f3ee;color:#536158;padding:7px 9px;border-radius:5px}
+.buyline{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:15px;margin-top:15px}
+.price{font-size:21px;font-weight:bold;color:var(--deep)}.price small{font-size:11px;font-weight:normal;color:var(--muted)}
+.buy{border:1px solid var(--deep);color:var(--deep);background:white;border-radius:22px;padding:9px 15px;cursor:pointer;font-weight:600}
+.buy:hover{background:var(--deep);color:#fff}
+.buy[disabled]{opacity:.5;cursor:default;background:#f2f3ee}.product.soldout .product-art{opacity:.55}.product-art img{width:100%;height:100%;object-fit:cover;position:relative}.product-art.photo:before{display:none}
+.benefits{background:#e9eee8;padding:48px 0}
+.benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;text-align:center}
+.benefit{padding:10px}.benefit .symbol{font-size:27px;color:#a17c2c}.benefit h3{font:20px Georgia,serif;color:var(--deep);margin:12px 0 7px}.benefit p{font-size:13px;color:#68746b;line-height:1.5;margin:0}
+.contact{background:var(--deep);color:white;padding:65px 0}
+.contact h2{color:#fff}.contact .sub{color:#c9d4ca}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.contact-card{background:#ffffff12;border:1px solid #ffffff25;border-radius:14px;padding:25px}
+.contact-row{display:flex;gap:13px;align-items:center;margin:15px 0;color:#e9eee8}
+.contact-link{color:#f0d68e;text-decoration:underline;text-decoration-color:#d7b45e;text-decoration-thickness:1px;text-underline-offset:4px;font-weight:600;display:inline-flex;align-items:center;gap:7px}
+.contact-link:hover{color:#fff;text-decoration-thickness:2px}
+.instagram-link span{display:inline-grid;place-items:center;width:19px;height:19px;border:1px solid currentColor;border-radius:50%;font-size:12px;line-height:1}
+
+.contact-row span:first-child{font-size:20px;width:28px;text-align:center}
+.contact .btn{background:var(--gold);color:#26352d;margin-top:12px}
+footer{padding:22px 0;background:#122f24;color:#b7c5b9;font-size:12px}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.note{font-size:11px;color:#9aa59b;margin-top:20px}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero-logo{max-width:220px;grid-row:1}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:13px}.nav{height:auto;min-height:70px;flex-wrap:wrap;padding:10px 0}.brand{font-size:19px}}
+@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}nav{order:3;width:100%;justify-content:center;padding-bottom:8px;font-size:13px}.order-top{padding:10px 14px;font-size:12px}.hero{padding:48px 0}.section{padding:52px 0}.grid{grid-template-columns:1fr}.product-art{height:230px}.benefit-grid,.contact-grid{grid-template-columns:1fr}.benefit-grid{gap:10px}.contact-card{padding:20px}h2{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#"><img src="logo.jpg" alt="Nur.Textile">Nur.Textile</a>
+    <nav><a href="#catalog">Каталог</a><a href="#about">О нас</a><a href="#contacts">Контакты</a></nav>
+    <a class="order-top" href="#contacts">Заказать</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <div class="eyebrow">Уют начинается с деталей</div>
+      <h1>Комфортный сон<br>каждую ночь</h1>
+      <p>Постельное бельё от Nur.Textile – лучшее качество за лучшую цену</p>
+      <div class="delivery-note"><span aria-hidden="true">✦</span> Бесплатная доставка по Таразу</div>
+      <a class="btn" href="#catalog">Смотреть каталог</a>
+    </div>
+    <img class="hero-logo" src="logo.jpg" alt="Логотип Nur.Textile">
+  </div>
+</section>
+
+<section class="section" id="catalog">
+ <div class="wrap">
+  <div class="section-head"><h2>Каталог товаров</h2><div class="sub">Выберите комплект, который подойдёт именно вашей спальне</div></div>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"><p class="sub" style="grid-column:1/-1;text-align:center">Загрузка каталога…</p></div>
+  <p class="note" id="note"></p>
+ </div>
+</section>
+
+<section class="benefits" id="about">
+ <div class="wrap">
+  <div class="section-head"><div class="kicker">Почему Nur.Textile</div><h2>Уют в каждой детали</h2><div class="sub">Забота о комфорте начинается с правильного выбора</div></div>
+  <div class="benefit-grid">
+   <div class="benefit"><div class="symbol">✧</div><h3>Приятные ткани</h3><p>Подбираем материалы, которые дарят комфорт во время сна.</p></div>
+   <div class="benefit"><div class="symbol">⌂</div><h3>Бесплатная доставка</h3><p>Доставим ваш заказ бесплатно по Таразу.</p></div>
+   <div class="benefit"><div class="symbol">♡</div><h3>Личный подход</h3><p>Поможем выбрать размер, ткань и подходящий комплект.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contacts">
+ <div class="wrap contact-grid">
+  <div><div class="kicker">Будем рады вашему заказу</div><h2>Свяжитесь с нами</h2><p class="sub">Напишите нам, чтобы уточнить наличие, размеры, доставку и оформить заказ.</p></div>
+  <div class="contact-card">
+   <div class="contact-row"><span>☎</span><span><b>Телефон / WhatsApp</b><br><a class="contact-link" data-wa data-text="phoneDisplay" href="#" target="_blank" rel="noopener">+7 705 630-28-93</a></span></div>
+   <div class="contact-row"><span>◎</span><span><b>Instagram</b><br><a class="contact-link instagram-link" data-ig href="#" target="_blank" rel="noopener"><span data-text="instagramHandle" style="display:inline;width:auto;height:auto;border:0;font-size:inherit">@nur.textile.taraz</span> <span aria-hidden="true">↗</span></a></span></div>
+   <div class="contact-row"><span>⌖</span><span><b>Город</b><br>Тараз</span></div>
+   <a class="btn" data-wa href="#" target="_blank" rel="noopener">Написать для заказа в WhatsApp</a>
+   <p class="note">Для оформления заказа нажмите кнопку или выберите товар в каталоге.</p>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Nur.Textile</span><span>Постельное бельё для вашего уюта</span></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let DATA;
+
+function art(p){
+ const c=p.color||'#a8bca9';
+ if(p.type==='pillow') return `<svg viewBox="0 0 300 200"><rect x="57" y="48" width="186" height="112" rx="24" fill="#f8f6ef" transform="rotate(-7 150 104)"/><rect x="76" y="61" width="148" height="88" rx="18" fill="${c}" transform="rotate(-7 150 104)"/></svg>`;
+ if(p.type==='cover') return `<svg viewBox="0 0 300 200"><path d="M42 65 Q150 25 258 65 L258 158 Q150 185 42 158Z" fill="${c}"/><path d="M42 65 Q150 100 258 65" stroke="#ead9c7" stroke-width="5" fill="none"/></svg>`;
+ return `<svg viewBox="0 0 300 200"><path d="M30 82 Q150 22 270 82 L270 166 Q150 130 30 166Z" fill="#f8f6ef"/><path d="M30 82 Q150 123 270 82 L270 166 Q150 205 30 166Z" fill="${c}"/><path d="M65 73 Q150 35 235 73 L235 101 Q150 128 65 101Z" fill="#fffdf7"/></svg>`;
+}
+
+function card(p){
+ const s=DATA.settings, photo=!!p.image, sold=p.inStock===false;
+ const price=Number(p.price).toLocaleString('ru-RU')+' '+(s.currency||'₸');
+ return `<article class="product${sold?' soldout':''}" data-category="${esc(p.category)}">
+  <div class="product-art${photo?' photo':''}" style="background:${esc(p.bg||'#e8e5dc')}">${photo?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">`:art(p)}</div>
+  <div class="product-body"><h3>${esc(p.name)}</h3><div class="desc">${esc(p.description)}</div>
+  <div class="specs">${(p.specs||[]).map(x=>`<span class="spec">${esc(x)}</span>`).join('')}</div>
+  <div class="buyline"><div class="price">${price}</div>
+  <button class="buy" data-id="${esc(p.id)}"${sold?' disabled':''}>${sold?'Нет в наличии':'Заказать'}</button></div></div></article>`;
+}
+
+function render(cat){
+ const list=DATA.products.filter(p=>cat==='all'||p.category===cat);
+ $('#grid').innerHTML=list.length?list.map(card).join(''):'<p class="sub" style="grid-column:1/-1;text-align:center">В этой категории пока нет товаров</p>';
+}
+
+function setupFilters(){
+ const cats=[{id:'all',name:'Все товары'}].concat(DATA.categories);
+ $('#filters').innerHTML=cats.map((c,i)=>`<button class="filter${i?'':' active'}" data-filter="${esc(c.id)}">${esc(c.name)}</button>`).join('');
+ $('#filters').addEventListener('click',e=>{
+  const b=e.target.closest('.filter'); if(!b) return;
+  document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));
+  b.classList.add('active'); render(b.dataset.filter);
+ });
+}
+
+function order(name){
+ const msg=encodeURIComponent('Здравствуйте! Хочу заказать: '+name.replace(/[«»]/g,'')+'. Подскажите, пожалуйста, наличие.');
+ window.open('https://wa.me/'+DATA.settings.whatsapp+'?text='+msg,'_blank');
+}
+
+fetch('products.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+ DATA=d; const s=d.settings;
+ document.querySelectorAll('[data-wa]').forEach(a=>a.href='https://wa.me/'+s.whatsapp);
+ document.querySelectorAll('[data-ig]').forEach(a=>a.href=s.instagramUrl);
+ document.querySelectorAll('[data-text]').forEach(el=>{if(s[el.dataset.text])el.textContent=s[el.dataset.text]});
+ $('#note').textContent=s.note||'';
+ setupFilters(); render('all');
+ $('#grid').addEventListener('click',e=>{
+  const b=e.target.closest('.buy'); if(!b||b.disabled) return;
+  const p=DATA.products.find(x=>String(x.id)===b.dataset.id); if(p) order(p.name);
+ });
+}).catch(err=>{
+ $('#grid').innerHTML='<p class="sub" style="grid-column:1/-1;text-align:center">Не удалось загрузить каталог. Проверьте файл products.json — возможно, в нём ошибка.</p>';
+ console.error(err);
+});
+
+</script>
+</body>
+</html>
